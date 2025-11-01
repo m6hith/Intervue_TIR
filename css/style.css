@@ -1,0 +1,292 @@
+:root {
+  --accent: #1d67bd;
+  --muted: #6b7280;
+  --card-radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: "Sora", sans-serif;
+  color: #111827;
+  background: #fff;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.navbar-brand span {
+  letter-spacing: 0.2px;
+  font-size: 1.05rem;
+}
+
+.nav-a {
+  color: #000;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.nav-a:hover {
+  transform: translateY(-2px);
+}
+
+.login-button {
+  background: rgba(255, 255, 255, 0.15);
+  color: #222;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(6px);
+  padding: 8px 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.login-button:hover {
+  background: #000;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.signup-button {
+  background: #000;
+  color: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  margin-left: 10px;
+  transition: 0.3s;
+}
+
+.signup-button:hover {
+  background: #fff;
+  color: #000;
+  transform: translateY(-2px);
+}
+
+header {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 1),
+    rgba(255, 255, 255, 0)
+  );
+}
+
+.search-bar {
+  width: 100%;
+  padding: 12px 18px;
+  border: 1.5px solid rgba(0, 0, 0, 0.15);
+  border-radius: 28px;
+  font-size: 1rem;
+  color: #111827;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease;
+  outline: none;
+}
+
+.search-bar::placeholder {
+  color: #9ca3af;
+}
+
+.search-bar:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 4px rgba(29, 103, 189, 0.15);
+  background: #fff;
+  transform: translateY(-2px);
+}
+
+.card {
+  border-radius: var(--card-radius);
+}
+
+.resource-card .card-body {
+  padding: 1.25rem;
+}
+
+.badge {
+  font-weight: 600;
+}
+
+.security-section {
+  background: #f9fafb;
+}
+
+.security-section h3 {
+  font-size: 1.5rem;
+}
+
+.security-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.5rem;
+  height: 100%;
+  transition: 0.3s;
+  position: relative;
+}
+
+.security-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+.security-card .icon {
+  font-size: 1.4rem;
+}
+
+.security-card .arrow-link {
+  position: absolute;
+  bottom: 1rem;
+  right: 1.25rem;
+  font-size: 1.25rem;
+  color: var(--accent);
+  transition: 0.2s;
+}
+
+.security-card .arrow-link:hover {
+  transform: translateX(4px);
+}
+
+.testimonial-section {
+  background-color: #ffffff;
+}
+
+.video-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.video-thumb {
+  border-radius: 1rem;
+  width: 100%;
+  max-width: 500px;
+  object-fit: cover;
+}
+
+.text-accent {
+  color: #1d67bd;
+}
+
+.explore-section {
+  background: #f9fafb;
+}
+
+.explore-card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: 0.3s;
+  height: 100%;
+  padding: 20px;
+}
+
+.explore-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+.explore-img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.explore-content {
+  padding: 1.25rem;
+}
+
+.learn-link {
+  color: var(--accent);
+  font-weight: 500;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+.learn-link:hover {
+  color: #ef7c00;
+  transform: translateX(4px);
+}
+
+.faq-section {
+  background-color: #fff5f1;
+  border-top: 1px solid #f0e0da;
+}
+
+.accordion-item {
+  background: transparent;
+  border: none;
+}
+
+.footer-section {
+  background-color: #27282c;
+  color: #e5e7eb;
+  font-size: 0.9rem;
+}
+
+.footer-logo {
+  height: 40px;
+}
+
+.footer-heading {
+  font-weight: 600;
+  color: #f9fafb;
+  margin-bottom: 1rem;
+}
+
+.footer-section a {
+  color: #9ca3af;
+  text-decoration: none;
+}
+
+.footer-section a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.subscribe-box input {
+  background-color: transparent;
+  border: 1px solid #374151;
+  color: #f3f4f6;
+}
+
+.subscribe-box input::placeholder {
+  color: #9ca3af;
+}
+
+.btn-accent {
+  background-color: #f59e0b;
+  border: none;
+  color: #111827;
+  font-weight: 600;
+}
+
+.btn-accent:hover {
+  background-color: #e69b00;
+}
+
+.social-icons a {
+  color: #9ca3af;
+  font-size: 1.2rem;
+  margin-right: 0.75rem;
+  transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #fbbf24;
+}
+
+.footer-credit {
+  color: #f59e0b;
+  text-decoration: none;
+}
+
+.footer-credit:hover {
+  text-decoration: underline;
+}
